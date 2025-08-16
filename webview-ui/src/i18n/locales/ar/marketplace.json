@@ -1,0 +1,150 @@
+{
+	"title": "سوق Roo",
+	"tabs": {
+		"installed": "المثبتة",
+		"settings": "الإعدادات",
+		"browse": "تصفح"
+	},
+	"done": "تم",
+	"refresh": "تحديث",
+	"filters": {
+		"search": {
+			"placeholder": "البحث في عناصر السوق...",
+			"placeholderMcp": "البحث في MCPs...",
+			"placeholderMode": "البحث في الأوضاع..."
+		},
+		"type": {
+			"label": "التصفية حسب النوع:",
+			"all": "كل الأنواع",
+			"mode": "وضع",
+			"mcpServer": "خادم MCP"
+		},
+		"sort": {
+			"label": "الفرز حسب:",
+			"name": "الاسم",
+			"author": "المؤلف",
+			"lastUpdated": "آخر تحديث"
+		},
+		"tags": {
+			"label": "التصفية حسب العلامات:",
+			"clear": "مسح العلامات",
+			"placeholder": "اكتب للبحث وتحديد العلامات...",
+			"noResults": "لم يتم العثور على علامات مطابقة",
+			"selected": "إظهار العناصر التي تحتوي على أي من العلامات المحددة",
+			"clickToFilter": "انقر فوق العلامات لتصفية العناصر"
+		},
+		"none": "لا شيء"
+	},
+	"sections": {
+		"organizationMcps": "{{organization}} MCPs",
+		"marketplace": "السوق"
+	},
+	"type-group": {
+		"modes": "الأوضاع",
+		"mcps": "خوادم MCP"
+	},
+	"items": {
+		"empty": {
+			"noItems": "لم يتم العثور على عناصر في السوق",
+			"withFilters": "حاول ضبط المرشحات الخاصة بك",
+			"noSources": "حاول إضافة مصدر في علامة تبويب المصادر",
+			"adjustFilters": "حاول ضبط المرشحات أو مصطلحات البحث",
+			"clearAllFilters": "مسح كل المرشحات"
+		},
+		"count": "تم العثور على {{count}} عناصر",
+		"components": "{{count}} مكونات",
+		"matched": "تمت مطابقة {{count}}",
+		"refresh": {
+			"button": "تحديث",
+			"refreshing": "جاري التحديث...",
+			"mayTakeMoment": "قد يستغرق هذا بعض الوقت."
+		},
+		"card": {
+			"by": "بواسطة {{author}}",
+			"from": "من {{source}}",
+			"install": "تثبيت",
+			"installProject": "تثبيت",
+			"installGlobal": "تثبيت (عالمي)",
+			"remove": "إزالة",
+			"removeProject": "إزالة",
+			"removeGlobal": "إزالة (عالمي)",
+			"viewSource": "عرض",
+			"viewOnSource": "عرض على {{source}}",
+			"noWorkspaceTooltip": "افتح مساحة عمل لتثبيت عناصر السوق",
+			"installed": "مثبت",
+			"removeProjectTooltip": "إزالة من المشروع الحالي",
+			"removeGlobalTooltip": "إزالة من التكوين العالمي",
+			"actionsMenuLabel": "المزيد من الإجراءات"
+		},
+		"removeFailed": "فشل إزالة العنصر: {{error}}",
+		"unknownError": "حدث خطأ غير معروف"
+	},
+	"install": {
+		"title": "تثبيت {{name}}",
+		"titleMode": "تثبيت وضع {{name}}",
+		"titleMcp": "تثبيت {{name}} MCP",
+		"scope": "نطاق التثبيت",
+		"project": "المشروع (مساحة العمل الحالية)",
+		"global": "عالمي (جميع مساحات العمل)",
+		"method": "طريقة التثبيت",
+		"prerequisites": "المتطلبات الأساسية",
+		"configuration": "التكوين",
+		"configurationDescription": "تكوين المعلمات المطلوبة لخادم MCP هذا",
+		"button": "تثبيت",
+		"successTitle": "تم تثبيت {{name}}",
+		"successDescription": "اكتمل التثبيت بنجاح",
+		"installed": "تم التثبيت بنجاح!",
+		"whatNextMcp": "يمكنك الآن تكوين واستخدام خادم MCP هذا. انقر فوق أيقونة MCP في الشريط الجانبي لتبديل علامات التبويب.",
+		"whatNextMode": "يمكنك الآن استخدام هذا الوضع. انقر فوق أيقونة الأوضاع في الشريط الجانبي لتبديل علامات التبويب.",
+		"done": "تم",
+		"goToMcp": "الذهاب إلى علامة تبويب MCP",
+		"goToModes": "الذهاب إلى إعدادات الأوضاع",
+		"moreInfoMcp": "عرض وثائق {{name}} MCP",
+		"validationRequired": "يرجى تقديم قيمة لـ {{paramName}}"
+	},
+	"sources": {
+		"title": "تكوين مصادر السوق",
+		"description": "أضف مستودعات Git التي تحتوي على عناصر السوق. سيتم جلب هذه المستودعات عند تصفح السوق.",
+		"add": {
+			"title": "إضافة مصدر جديد",
+			"urlPlaceholder": "عنوان URL لمستودع Git (على سبيل المثال، https://github.com/username/repo)",
+			"urlFormats": "التنسيقات المدعومة: HTTPS (https://github.com/username/repo)، SSH (git@github.com:username/repo.git)، أو بروتوكول Git (git://github.com/username/repo.git)",
+			"namePlaceholder": "اسم العرض (20 حرفًا كحد أقصى)",
+			"button": "إضافة مصدر"
+		},
+		"current": {
+			"title": "المصادر الحالية",
+			"empty": "لا توجد مصادر مكونة. أضف مصدرًا للبدء.",
+			"refresh": "تحديث هذا المصدر",
+			"remove": "إزالة المصدر"
+		},
+		"errors": {
+			"emptyUrl": "لا يمكن أن يكون عنوان URL فارغًا",
+			"invalidUrl": "تنسيق عنوان URL غير صالح",
+			"nonVisibleChars": "يحتوي عنوان URL على أحرف غير مرئية بخلاف المسافات",
+			"invalidGitUrl": "يجب أن يكون عنوان URL صالحًا لمستودع Git (على سبيل المثال، https://github.com/username/repo)",
+			"duplicateUrl": "عنوان URL هذا موجود بالفعل في القائمة (تطابق غير حساس لحالة الأحرف والمسافات البيضاء)",
+			"nameTooLong": "يجب أن يكون الاسم 20 حرفًا أو أقل",
+			"nonVisibleCharsName": "يحتوي الاسم على أحرف غير مرئية بخلاف المسافات",
+			"duplicateName": "هذا الاسم مستخدم بالفعل (تطابق غير حساس لحالة الأحرف والمسافات البيضاء)",
+			"emojiName": "قد تتسبب أحرف الرموز التعبيرية في حدوث مشكلات في العرض",
+			"maxSources": "الحد الأقصى المسموح به هو {{max}} مصادر"
+		}
+	},
+	"removeConfirm": {
+		"mode": {
+			"title": "إزالة الوضع",
+			"message": "هل أنت متأكد من أنك تريد إزالة الوضع \"{{modeName}}\"؟",
+			"rulesWarning": "سيؤدي هذا أيضًا إلى إزالة أي ملفات قواعد مرتبطة بهذا الوضع."
+		},
+		"mcp": {
+			"title": "إزالة خادم MCP",
+			"message": "هل أنت متأكد من أنك تريد إزالة خادم MCP \"{{mcpName}}\"؟"
+		},
+		"cancel": "إلغاء",
+		"confirm": "إزالة"
+	},
+	"footer": {
+		"issueText": "هل وجدت مشكلة في أحد عناصر السوق أو لديك اقتراحات لعناصر جديدة؟ <0>افتح قضية على GitHub</0> لإعلامنا!"
+	}
+}

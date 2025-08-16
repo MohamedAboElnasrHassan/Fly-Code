@@ -1,0 +1,384 @@
+{
+	"greeting": "مرحبًا بك في Roo Code!",
+	"task": {
+		"title": "المهمة",
+		"expand": "توسيع المهمة",
+		"collapse": "طي المهمة",
+		"seeMore": "رؤية المزيد",
+		"seeLess": "رؤية أقل",
+		"tokens": "الرموز",
+		"cache": "ذاكرة التخزين المؤقت",
+		"apiCost": "تكلفة واجهة برمجة التطبيقات",
+		"size": "الحجم",
+		"condenseContext": "تكثيف السياق بذكاء",
+		"contextWindow": "طول السياق",
+		"closeAndStart": "إغلاق المهمة وبدء مهمة جديدة",
+		"export": "تصدير سجل المهام",
+		"share": "مشاركة المهمة",
+		"delete": "حذف المهمة (Shift + انقر لتخطي التأكيد)",
+		"shareWithOrganization": "مشاركة مع المؤسسة",
+		"shareWithOrganizationDescription": "يمكن لأعضاء مؤسستك فقط الوصول",
+		"sharePublicly": "مشاركة بشكل عام",
+		"sharePubliclyDescription": "يمكن لأي شخص لديه الرابط الوصول",
+		"connectToCloud": "الاتصال بالسحابة",
+		"connectToCloudDescription": "سجل الدخول إلى Roo Code Cloud لمشاركة المهام",
+		"sharingDisabledByOrganization": "تم تعطيل المشاركة من قبل المؤسسة",
+		"shareSuccessOrganization": "تم نسخ رابط المؤسسة إلى الحافظة",
+		"shareSuccessPublic": "تم نسخ الرابط العام إلى الحافظة"
+	},
+	"unpin": "إلغاء التثبيت",
+	"pin": "تثبيت",
+	"retry": {
+		"title": "إعادة المحاولة",
+		"tooltip": "حاول العملية مرة أخرى"
+	},
+	"startNewTask": {
+		"title": "بدء مهمة جديدة",
+		"tooltip": "بدء مهمة جديدة"
+	},
+	"proceedAnyways": {
+		"title": "المتابعة على أي حال",
+		"tooltip": "المتابعة أثناء تنفيذ الأمر"
+	},
+	"save": {
+		"title": "حفظ",
+		"tooltip": "حفظ تغييرات الرسالة"
+	},
+	"tokenProgress": {
+		"availableSpace": "المساحة المتاحة: {{amount}} رموز",
+		"tokensUsed": "الرموز المستخدمة: {{used}} من {{total}}",
+		"reservedForResponse": "محجوز لاستجابة النموذج: {{amount}} رموز"
+	},
+	"reject": {
+		"title": "رفض",
+		"tooltip": "رفض هذا الإجراء"
+	},
+	"completeSubtaskAndReturn": "إكمال المهمة الفرعية والعودة",
+	"approve": {
+		"title": "موافقة",
+		"tooltip": "الموافقة على هذا الإجراء"
+	},
+	"read-batch": {
+		"approve": {
+			"title": "الموافقة على الكل"
+		},
+		"deny": {
+			"title": "رفض الكل"
+		}
+	},
+	"runCommand": {
+		"title": "تشغيل الأمر",
+		"tooltip": "تنفيذ هذا الأمر"
+	},
+	"proceedWhileRunning": {
+		"title": "المتابعة أثناء التشغيل",
+		"tooltip": "المتابعة على الرغم من التحذيرات"
+	},
+	"killCommand": {
+		"title": "إنهاء الأمر",
+		"tooltip": "إنهاء الأمر الحالي"
+	},
+	"resumeTask": {
+		"title": "استئناف المهمة",
+		"tooltip": "متابعة المهمة الحالية"
+	},
+	"terminate": {
+		"title": "إنهاء",
+		"tooltip": "إنهاء المهمة الحالية"
+	},
+	"cancel": {
+		"title": "إلغاء",
+		"tooltip": "إلغاء العملية الحالية"
+	},
+	"editMessage": {
+		"placeholder": "تعديل رسالتك..."
+	},
+	"scrollToBottom": "التمرير إلى أسفل الدردشة",
+	"about": "أنشئ وأعد هيكلة وصحح الكود بمساعدة الذكاء الاصطناعي. تحقق من <DocsLink>توثيقنا</DocsLink> لمعرفة المزيد.",
+	"onboarding": "قائمة مهامك في مساحة العمل هذه فارغة.",
+	"rooTips": {
+		"boomerangTasks": {
+			"title": "تنظيم المهام",
+			"description": "قسم المهام إلى أجزاء أصغر يمكن إدارتها"
+		},
+		"stickyModels": {
+			"title": "نماذج ثابتة",
+			"description": "يتذكر كل وضع آخر نموذج استخدمته"
+		},
+		"tools": {
+			"title": "أدوات",
+			"description": "اسمح للذكاء الاصطناعي بحل المشكلات عن طريق تصفح الويب وتشغيل الأوامر والمزيد"
+		},
+		"customizableModes": {
+			"title": "أوضاع قابلة للتخصيص",
+			"description": "شخصيات متخصصة بسلوكياتها ونماذجها المخصصة"
+		}
+	},
+	"selectMode": "حدد وضعًا للتفاعل",
+	"selectApiConfig": "حدد تكوين واجهة برمجة التطبيقات",
+	"enhancePrompt": "تحسين الموجه بسياق إضافي",
+	"modeSelector": {
+		"title": "الأوضاع",
+		"marketplace": "سوق الأوضاع",
+		"settings": "إعدادات الأوضاع",
+		"description": "شخصيات متخصصة تصمم سلوك Roo.",
+		"searchPlaceholder": "البحث في الأوضاع...",
+		"noResults": "لم يتم العثور على نتائج"
+	},
+	"enhancePromptDescription": "يساعد زر 'تحسين الموجه' في تحسين موجهك من خلال توفير سياق إضافي أو توضيح أو إعادة صياغة. حاول كتابة موجه هنا والنقر على الزر مرة أخرى لترى كيف يعمل.",
+	"addImages": "إضافة صور إلى الرسالة",
+	"sendMessage": "إرسال رسالة",
+	"stopTts": "إيقاف تحويل النص إلى كلام",
+	"typeMessage": "اكتب رسالة...",
+	"typeTask": "اكتب مهمتك هنا...",
+	"addContext": "@ لإضافة سياق، / للأوامر",
+	"dragFiles": "استمر في الضغط على shift لسحب الملفات",
+	"dragFilesImages": "استمر في الضغط على shift لسحب الملفات/الصور",
+	"errorReadingFile": "خطأ في قراءة الملف:",
+	"noValidImages": "لم تتم معالجة أي صور صالحة",
+	"separator": "فاصل",
+	"edit": "تعديل...",
+	"forNextMode": "للوضع التالي",
+	"forPreviousMode": "للوضع السابق",
+	"apiRequest": {
+		"title": "طلب واجهة برمجة التطبيقات",
+		"failed": "فشل طلب واجهة برمجة التطبيقات",
+		"streaming": "طلب واجهة برمجة التطبيقات...",
+		"cancelled": "تم إلغاء طلب واجهة برمجة التطبيقات",
+		"streamingFailed": "فشل بث واجهة برمجة التطبيقات"
+	},
+	"checkpoint": {
+		"regular": "نقطة تفتيش",
+		"initializingWarning": "لا تزال نقطة التفتيش قيد التهيئة... إذا استغرق هذا وقتًا طويلاً، يمكنك تعطيل نقاط التفتيش في <settingsLink>الإعدادات</settingsLink> وإعادة تشغيل مهمتك.",
+		"menu": {
+			"viewDiff": "عرض الفرق",
+			"restore": "استعادة نقطة التفتيش",
+			"restoreFiles": "استعادة الملفات",
+			"restoreFilesDescription": "يستعيد ملفات مشروعك إلى لقطة تم التقاطها في هذه المرحلة.",
+			"restoreFilesAndTask": "استعادة الملفات والمهمة",
+			"confirm": "تأكيد",
+			"cancel": "إلغاء",
+			"cannotUndo": "لا يمكن التراجع عن هذا الإجراء.",
+			"restoreFilesAndTaskDescription": "يستعيد ملفات مشروعك إلى لقطة تم التقاطها في هذه المرحلة ويحذف جميع الرسائل بعد هذه النقطة."
+		},
+		"current": "حالي"
+	},
+	"contextCondense": {
+		"title": "تم تكثيف السياق",
+		"condensing": "جاري تكثيف السياق...",
+		"errorHeader": "فشل تكثيف السياق",
+		"tokens": "رموز"
+	},
+	"instructions": {
+		"wantsToFetch": "يريد Roo جلب تعليمات مفصلة للمساعدة في المهمة الحالية"
+	},
+	"fileOperations": {
+		"wantsToRead": "يريد Roo قراءة هذا الملف:",
+		"wantsToReadMultiple": "يريد Roo قراءة ملفات متعددة:",
+		"wantsToReadAndXMore": "يريد Roo قراءة هذا الملف و {{count}} المزيد:",
+		"wantsToReadOutsideWorkspace": "يريد Roo قراءة هذا الملف خارج مساحة العمل:",
+		"didRead": "قرأ Roo هذا الملف:",
+		"wantsToEdit": "يريد Roo تعديل هذا الملف:",
+		"wantsToEditOutsideWorkspace": "يريد Roo تعديل هذا الملف خارج مساحة العمل:",
+		"wantsToEditProtected": "يريد Roo تعديل ملف تكوين محمي:",
+		"wantsToApplyBatchChanges": "يريد Roo تطبيق تغييرات على ملفات متعددة:",
+		"wantsToCreate": "يريد Roo إنشاء ملف جديد:",
+		"wantsToSearchReplace": "يريد Roo البحث والاستبدال في هذا الملف:",
+		"didSearchReplace": "أجرى Roo بحثًا واستبدالًا على هذا الملف:",
+		"wantsToInsert": "يريد Roo إدراج محتوى في هذا الملف:",
+		"wantsToInsertWithLineNumber": "يريد Roo إدراج محتوى في هذا الملف في السطر {{lineNumber}}:",
+		"wantsToInsertAtEnd": "يريد Roo إلحاق محتوى بنهاية هذا الملف:"
+	},
+	"directoryOperations": {
+		"wantsToViewTopLevel": "يريد Roo عرض الملفات ذات المستوى الأعلى في هذا الدليل:",
+		"didViewTopLevel": "عرض Roo الملفات ذات المستوى الأعلى في هذا الدليل:",
+		"wantsToViewTopLevelOutsideWorkspace": "يريد Roo عرض الملفات ذات المستوى الأعلى في هذا الدليل (خارج مساحة العمل):",
+		"didViewTopLevelOutsideWorkspace": "عرض Roo الملفات ذات المستوى الأعلى في هذا الدليل (خارج مساحة العمل):",
+		"wantsToViewRecursive": "يريد Roo عرض جميع الملفات بشكل متكرر في هذا الدليل:",
+		"didViewRecursive": "عرض Roo جميع الملفات بشكل متكرر في هذا الدليل:",
+		"wantsToViewRecursiveOutsideWorkspace": "يريد Roo عرض جميع الملفات بشكل متكرر في هذا الدليل (خارج مساحة العمل):",
+		"didViewRecursiveOutsideWorkspace": "عرض Roo جميع الملفات بشكل متكرر في هذا الدليل (خارج مساحة العمل):",
+		"wantsToViewDefinitions": "يريد Roo عرض أسماء تعريفات الكود المصدري المستخدمة في هذا الدليل:",
+		"didViewDefinitions": "عرض Roo أسماء تعريفات الكود المصدري المستخدمة في هذا الدليل:",
+		"wantsToViewDefinitionsOutsideWorkspace": "يريد Roo عرض أسماء تعريفات الكود المصدري المستخدمة في هذا الدليل (خارج مساحة العمل):",
+		"didViewDefinitionsOutsideWorkspace": "عرض Roo أسماء تعريفات الكود المصدري المستخدمة في هذا الدليل (خارج مساحة العمل):",
+		"wantsToSearch": "يريد Roo البحث في هذا الدليل عن <code>{{regex}}</code>:",
+		"didSearch": "بحث Roo في هذا الدليل عن <code>{{regex}}</code>:",
+		"wantsToSearchOutsideWorkspace": "يريد Roo البحث في هذا الدليل (خارج مساحة العمل) عن <code>{{regex}}</code>:",
+		"didSearchOutsideWorkspace": "بحث Roo في هذا الدليل (خارج مساحة العمل) عن <code>{{regex}}</code>:"
+	},
+	"codebaseSearch": {
+		"wantsToSearch": "يريد Roo البحث في قاعدة الكود عن <code>{{query}}</code>:",
+		"wantsToSearchWithPath": "يريد Roo البحث في قاعدة الكود عن <code>{{query}}</code> في <code>{{path}}</code>:",
+		"didSearch_one": "تم العثور على نتيجة واحدة",
+		"didSearch_other": "تم العثور على {{count}} نتائج",
+		"resultTooltip": "درجة التشابه: {{score}} (انقر لفتح الملف)"
+	},
+	"commandOutput": "إخراج الأمر",
+	"commandExecution": {
+		"running": "قيد التشغيل",
+		"pid": "معرف العملية: {{pid}}",
+		"exited": "انتهى ({{exitCode}})",
+		"manageCommands": "إدارة أذونات الأوامر",
+		"commandManagementDescription": "إدارة أذونات الأوامر: انقر فوق ✓ للسماح بالتنفيذ التلقائي، ✗ لرفض التنفيذ. يمكن تبديل الأنماط تشغيل/إيقاف أو إزالتها من القوائم. <settingsLink>عرض جميع الإعدادات</settingsLink>",
+		"addToAllowed": "إضافة إلى القائمة المسموح بها",
+		"removeFromAllowed": "إزالة من القائمة المسموح بها",
+		"addToDenied": "إضافة إلى القائمة المرفوضة",
+		"removeFromDenied": "إزالة من القائمة المرفوضة",
+		"abortCommand": "إحباط تنفيذ الأمر",
+		"expandOutput": "توسيع الإخراج",
+		"collapseOutput": "طي الإخراج",
+		"expandManagement": "توسيع قسم إدارة الأوامر",
+		"collapseManagement": "طي قسم إدارة الأوامر"
+	},
+	"response": "الاستجابة",
+	"arguments": "الوسائط",
+	"mcp": {
+		"wantsToUseTool": "يريد Roo استخدام أداة على خادم {{serverName}} MCP:",
+		"wantsToAccessResource": "يريد Roo الوصول إلى مورد على خادم {{serverName}} MCP:"
+	},
+	"modes": {
+		"wantsToSwitch": "يريد Roo التبديل إلى وضع {{mode}}",
+		"wantsToSwitchWithReason": "يريد Roo التبديل إلى وضع {{mode}} لأن: {{reason}}",
+		"didSwitch": "قام Roo بالتبديل إلى وضع {{mode}}",
+		"didSwitchWithReason": "قام Roo بالتبديل إلى وضع {{mode}} لأن: {{reason}}"
+	},
+	"subtasks": {
+		"wantsToCreate": "يريد Roo إنشاء مهمة فرعية جديدة في وضع {{mode}}:",
+		"wantsToFinish": "يريد Roo إنهاء هذه المهمة الفرعية",
+		"newTaskContent": "تعليمات المهمة الفرعية",
+		"completionContent": "اكتملت المهمة الفرعية",
+		"resultContent": "نتائج المهمة الفرعية",
+		"defaultResult": "يرجى المتابعة إلى المهمة التالية.",
+		"completionInstructions": "اكتملت المهمة الفرعية! يمكنك مراجعة النتائج واقتراح أي تصحيحات أو خطوات تالية. إذا كان كل شيء يبدو جيدًا، قم بالتأكيد لإعادة النتيجة إلى المهمة الأصلية."
+	},
+	"questions": {
+		"hasQuestion": "لدى Roo سؤال:"
+	},
+	"taskCompleted": "اكتملت المهمة",
+	"error": "خطأ",
+	"diffError": {
+		"title": "فشل التعديل"
+	},
+	"troubleMessage": "يواجه Roo مشكلة...",
+	"powershell": {
+		"issues": "يبدو أنك تواجه مشكلات في Windows PowerShell، يرجى الاطلاع على هذا"
+	},
+	"autoApprove": {
+		"title": "موافقة تلقائية:",
+		"none": "لا شيء",
+		"description": "تسمح الموافقة التلقائية لـ Roo Code بتنفيذ الإجراءات دون طلب إذن. قم بتمكينها فقط للإجراءات التي تثق بها تمامًا. يتوفر تكوين أكثر تفصيلاً في <settingsLink>الإعدادات</settingsLink>.",
+		"selectOptionsFirst": "حدد خيارًا واحدًا على الأقل أدناه لتمكين الموافقة التلقائية",
+		"toggleAriaLabel": "تبديل الموافقة التلقائية",
+		"disabledAriaLabel": "تم تعطيل الموافقة التلقائية - حدد الخيارات أولاً"
+	},
+	"announcement": {
+		"title": "🎉 إصدار Roo Code {{version}}",
+		"description": "يقدم Roo Code {{version}} ميزات جديدة قوية وتحسينات كبيرة لتعزيز سير عمل التطوير الخاص بك.",
+		"whatsNew": "ما الجديد",
+		"feature1": "<bold>قائمة انتظار الرسائل</bold>: ضع رسائل متعددة في قائمة الانتظار أثناء عمل Roo، مما يتيح لك مواصلة تخطيط سير عملك دون انقطاع.",
+		"feature2": "<bold>أوامر الشرطة المائلة المخصصة</bold>: أنشئ أوامر شرطة مائلة مخصصة للوصول السريع إلى المطالبات وسير العمل المستخدمة بشكل متكرر، مع إدارة كاملة لواجهة المستخدم.",
+		"feature3": "<bold>أدوات Gemini المحسنة</bold>: توفر إمكانيات سياق URL الجديدة وتأريض بحث Google لنماذج Gemini معلومات ويب في الوقت الفعلي وقدرات بحث محسنة.",
+		"hideButton": "إخفاء الإعلان",
+		"detailsDiscussLinks": "احصل على مزيد من التفاصيل وناقش في <discordLink>Discord</discordLink> و <redditLink>Reddit</redditLink> 🚀"
+	},
+	"reasoning": {
+		"thinking": "يفكر",
+		"seconds": "{{count}} ثانية"
+	},
+	"followUpSuggest": {
+		"copyToInput": "نسخ إلى الإدخال (نفس shift + انقر)",
+		"autoSelectCountdown": "تحديد تلقائي في {{count}} ثانية",
+		"countdownDisplay": "{{count}} ثانية"
+	},
+	"browser": {
+		"rooWantsToUse": "يريد Roo استخدام المتصفح:",
+		"consoleLogs": "سجلات وحدة التحكم",
+		"noNewLogs": "(لا توجد سجلات جديدة)",
+		"screenshot": "لقطة شاشة للمتصفح",
+		"cursor": "المؤشر",
+		"navigation": {
+			"step": "الخطوة {{current}} من {{total}}",
+			"previous": "السابق",
+			"next": "التالي"
+		},
+		"sessionStarted": "بدأت جلسة المتصفح",
+		"actions": {
+			"title": "إجراء التصفح: ",
+			"launch": "تشغيل المتصفح في {{url}}",
+			"click": "النقر ({{coordinate}})",
+			"type": "اكتب \"{{text}}\"",
+			"scrollDown": "التمرير لأسفل",
+			"scrollUp": "التمرير لأعلى",
+			"close": "إغلاق المتصفح"
+		}
+	},
+	"codeblock": {
+		"tooltips": {
+			"expand": "توسيع كتلة الكود",
+			"collapse": "طي كتلة الكود",
+			"enable_wrap": "تمكين التفاف الكلمات",
+			"disable_wrap": "تعطيل التفاف الكلمات",
+			"copy_code": "نسخ الكود"
+		}
+	},
+	"systemPromptWarning": "تحذير: تجاوز موجه النظام المخصص نشط. يمكن أن يؤدي هذا إلى كسر الوظائف بشدة والتسبب في سلوك غير متوقع.",
+	"profileViolationWarning": "ملف التعريف الحالي غير متوافق مع إعدادات مؤسستك",
+	"shellIntegration": {
+		"title": "تحذير من تنفيذ الأوامر",
+		"description": "يتم تنفيذ الأمر الخاص بك دون تكامل shell طرفية VSCode. لمنع هذا التحذير، يمكنك تعطيل تكامل shell في قسم <strong>الطرفية</strong> من <settingsLink>إعدادات Roo Code</settingsLink> أو استكشاف أخطاء تكامل طرفية VSCode وإصلاحها باستخدام الرابط أدناه.",
+		"troubleshooting": "انقر هنا للحصول على وثائق تكامل shell."
+	},
+	"ask": {
+		"autoApprovedRequestLimitReached": {
+			"title": "تم الوصول إلى حد الطلبات المعتمدة تلقائيًا",
+			"description": "وصل Roo إلى الحد المعتمد تلقائيًا وهو {{count}} طلب (طلبات) واجهة برمجة تطبيقات. هل ترغب في إعادة تعيين العدد والمتابعة في المهمة؟",
+			"button": "إعادة التعيين والمتابعة"
+		},
+		"autoApprovedCostLimitReached": {
+			"title": "تم الوصول إلى حد التكلفة المعتمدة تلقائيًا",
+			"description": "وصل Roo إلى حد التكلفة المعتمد تلقائيًا وهو ${{count}}. هل ترغب في إعادة تعيين التكلفة والمتابعة في المهمة؟",
+			"button": "إعادة التعيين والمتابعة"
+		}
+	},
+	"indexingStatus": {
+		"ready": "الفهرس جاهز",
+		"indexing": "جاري الفهرسة {{percentage}}%",
+		"indexed": "مفهرس",
+		"error": "خطأ في الفهرس",
+		"status": "حالة الفهرس"
+	},
+	"versionIndicator": {
+		"ariaLabel": "الإصدار {{version}} - انقر لعرض ملاحظات الإصدار"
+	},
+	"rooCloudCTA": {
+		"title": "Roo Code Cloud قريبًا!",
+		"description": "قم بتشغيل وكلاء Roomote في السحابة، والوصول إلى مهامك من أي مكان، والتعاون مع الآخرين، والمزيد.",
+		"joinWaitlist": "انضم إلى قائمة الانتظار للحصول على وصول مبكر."
+	},
+	"command": {
+		"triggerDescription": "تشغيل الأمر {{name}}"
+	},
+	"slashCommands": {
+		"tooltip": "إدارة أوامر الشرطة المائلة",
+		"title": "أوامر الشرطة المائلة",
+		"description": "أنشئ أوامر شرطة مائلة مخصصة للوصول السريع إلى المطالبات وسير العمل المستخدمة بشكل متكرر. <DocsLink>المستندات</DocsLink>",
+		"globalCommands": "الأوامر العالمية",
+		"workspaceCommands": "أوامر مساحة العمل",
+		"globalCommand": "أمر عالمي",
+		"editCommand": "تعديل الأمر",
+		"deleteCommand": "حذف الأمر",
+		"newGlobalCommandPlaceholder": "أمر عالمي جديد...",
+		"newWorkspaceCommandPlaceholder": "أمر مساحة عمل جديد...",
+		"deleteDialog": {
+			"title": "حذف الأمر",
+			"description": "هل أنت متأكد من أنك تريد حذف الأمر \"{{name}}\"؟ لا يمكن التراجع عن هذا الإجراء.",
+			"cancel": "إلغاء",
+			"confirm": "حذف"
+		}
+	},
+	"queuedMessages": {
+		"title": "الرسائل في قائمة الانتظار:",
+		"clickToEdit": "انقر لتعديل الرسالة"
+	}
+}

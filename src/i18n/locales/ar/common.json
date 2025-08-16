@@ -1,0 +1,195 @@
+{
+	"extension": {
+		"name": "Roo Code",
+		"description": "فريق تطوير كامل من وكلاء الذكاء الاصطناعي في محرر الأكواد الخاص بك."
+	},
+	"number_format": {
+		"thousand_suffix": "ألف",
+		"million_suffix": "مليون",
+		"billion_suffix": "مليار"
+	},
+	"welcome": "مرحبًا، {{name}}! لديك {{count}} إشعارات.",
+	"items": {
+		"zero": "لا توجد عناصر",
+		"one": "عنصر واحد",
+		"other": "{{count}} عناصر"
+	},
+	"confirmation": {
+		"reset_state": "هل أنت متأكد من أنك تريد إعادة تعيين كل الحالة وتخزين الأسرار في الامتداد؟ لا يمكن التراجع عن هذا الإجراء.",
+		"delete_config_profile": "هل أنت متأكد من أنك تريد حذف ملف تعريف التكوين هذا؟",
+		"delete_custom_mode_with_rules": "هل أنت متأكد من أنك تريد حذف وضع {scope} هذا؟\n\nسيؤدي هذا أيضًا إلى حذف مجلد القواعد المرتبط في:\n{rulesFolderPath}"
+	},
+	"errors": {
+		"invalid_data_uri": "تنسيق URI للبيانات غير صالح",
+		"error_copying_image": "خطأ في نسخ الصورة: {{errorMessage}}",
+		"error_opening_image": "خطأ في فتح الصورة: {{error}}",
+		"error_saving_image": "خطأ في حفظ الصورة: {{errorMessage}}",
+		"could_not_open_file": "تعذر فتح الملف: {{errorMessage}}",
+		"could_not_open_file_generic": "تعذر فتح الملف!",
+		"checkpoint_timeout": "انتهت مهلة محاولة استعادة نقطة التفتيش.",
+		"checkpoint_failed": "فشل استعادة نقطة التفتيش.",
+		"git_not_installed": "Git مطلوب لميزة نقاط التفتيش. يرجى تثبيت Git لتمكين نقاط التفتيش.",
+		"no_workspace": "يرجى فتح مجلد مشروع أولاً",
+		"update_support_prompt": "فشل تحديث موجه الدعم",
+		"reset_support_prompt": "فشل إعادة تعيين موجه الدعم",
+		"enhance_prompt": "فشل تحسين الموجه",
+		"get_system_prompt": "فشل الحصول على موجه النظام",
+		"search_commits": "فشل البحث في التعهدات",
+		"save_api_config": "فشل حفظ تكوين واجهة برمجة التطبيقات",
+		"create_api_config": "فشل إنشاء تكوين واجهة برمجة التطبيقات",
+		"rename_api_config": "فشل إعادة تسمية تكوين واجهة برمجة التطبيقات",
+		"load_api_config": "فشل تحميل تكوين واجهة برمجة التطبيقات",
+		"delete_api_config": "فشل حذف تكوين واجهة برمجة التطبيقات",
+		"list_api_config": "فشل الحصول على قائمة تكوين واجهة برمجة التطبيقات",
+		"update_server_timeout": "فشل تحديث مهلة الخادم",
+		"hmr_not_running": "خادم التطوير المحلي لا يعمل، لن يعمل HMR. يرجى تشغيل 'npm run dev' قبل تشغيل الامتداد لتمكين HMR.",
+		"retrieve_current_mode": "خطأ: فشل استرداد الوضع الحالي من الحالة.",
+		"failed_delete_repo": "فشل حذف المستودع الظلي أو الفرع المرتبط: {{error}}",
+		"failed_remove_directory": "فشل إزالة دليل المهمة: {{error}}",
+		"custom_storage_path_unusable": "مسار التخزين المخصص \"{{path}}\" غير قابل للاستخدام، سيتم استخدام المسار الافتراضي",
+		"cannot_access_path": "لا يمكن الوصول إلى المسار {{path}}: {{error}}",
+		"settings_import_failed": "فشل استيراد الإعدادات: {{error}}.",
+		"mistake_limit_guidance": "قد يشير هذا إلى فشل في عملية تفكير النموذج أو عدم القدرة على استخدام أداة بشكل صحيح، والذي يمكن تخفيفه ببعض الإرشادات من المستخدم (على سبيل المثال، \"حاول تقسيم المهمة إلى خطوات أصغر\").",
+		"violated_organization_allowlist": "فشل تشغيل المهمة: ملف التعريف الحالي غير متوافق مع إعدادات مؤسستك",
+		"condense_failed": "فشل تكثيف السياق",
+		"condense_not_enough_messages": "لا توجد رسائل كافية لتكثيف السياق",
+		"condensed_recently": "تم تكثيف السياق مؤخرًا؛ تخطي هذه المحاولة",
+		"condense_handler_invalid": "معالج واجهة برمجة التطبيقات لتكثيف السياق غير صالح",
+		"condense_context_grew": "زاد حجم السياق أثناء التكثيف؛ تخطي هذه المحاولة",
+		"url_timeout": "استغرق تحميل موقع الويب وقتًا طويلاً (مهلة). قد يكون هذا بسبب اتصال بطيء أو موقع ويب ثقيل أو أن الموقع غير متاح مؤقتًا. يمكنك المحاولة مرة أخرى لاحقًا أو التحقق مما إذا كان عنوان URL صحيحًا.",
+		"url_not_found": "تعذر العثور على عنوان موقع الويب. يرجى التحقق مما إذا كان عنوان URL صحيحًا وحاول مرة أخرى.",
+		"no_internet": "لا يوجد اتصال بالإنترنت. يرجى التحقق من اتصال الشبكة وحاول مرة أخرى.",
+		"url_forbidden": "الوصول إلى هذا الموقع محظور. قد يحظر الموقع الوصول الآلي أو يتطلب مصادقة.",
+		"url_page_not_found": "لم يتم العثور على الصفحة. يرجى التحقق مما إذا كان عنوان URL صحيحًا.",
+		"url_request_aborted": "تم إحباط طلب جلب عنوان URL. قد يحدث هذا إذا كان الموقع يحظر الوصول الآلي أو يتطلب مصادقة أو إذا كانت هناك مشكلة في الشبكة. يرجى المحاولة مرة أخرى أو التحقق مما إذا كان عنوان URL يمكن الوصول إليه في متصفح عادي.",
+		"url_fetch_failed": "فشل جلب محتوى URL: {{error}}",
+		"url_fetch_error_with_url": "خطأ في جلب المحتوى لـ {{url}}: {{error}}",
+		"command_timeout": "انتهت مهلة تنفيذ الأمر بعد {{seconds}} ثانية",
+		"share_task_failed": "فشل مشاركة المهمة. يرجى المحاولة مرة أخرى.",
+		"share_no_active_task": "لا توجد مهمة نشطة لمشاركتها",
+		"share_auth_required": "المصادقة مطلوبة. يرجى تسجيل الدخول لمشاركة المهام.",
+		"share_not_enabled": "مشاركة المهام غير ممكّنة لهذه المؤسسة.",
+		"share_task_not_found": "لم يتم العثور على المهمة أو تم رفض الوصول.",
+		"mode_import_failed": "فشل استيراد الوضع: {{error}}",
+		"delete_rules_folder_failed": "فشل حذف مجلد القواعد: {{rulesFolderPath}}. خطأ: {{error}}",
+		"command_not_found": "الأمر '{{name}}' غير موجود",
+		"open_command_file": "فشل فتح ملف الأمر",
+		"delete_command": "فشل حذف الأمر",
+		"no_workspace_for_project_command": "لم يتم العثور على مجلد مساحة عمل لأمر المشروع",
+		"command_already_exists": "الأمر \"{{commandName}}\" موجود بالفعل",
+		"create_command_failed": "فشل إنشاء الأمر",
+		"command_template_content": "---\ndescription: \"وصف موجز لما يفعله هذا الأمر\"\n---\n\nهذا أمر شرطة مائلة جديد. قم بتحرير هذا الملف لتخصيص سلوك الأمر.",
+		"claudeCode": {
+			"processExited": "انتهت عملية Claude Code برمز {{exitCode}}.",
+			"errorOutput": "إخراج الخطأ: {{output}}",
+			"processExitedWithError": "انتهت عملية Claude Code برمز {{exitCode}}. إخراج الخطأ: {{output}}",
+			"stoppedWithReason": "توقف Claude Code لسبب: {{reason}}",
+			"apiKeyModelPlanMismatch": "مفاتيح واجهة برمجة التطبيقات وخطط الاشتراك تسمح بنماذج مختلفة. تأكد من أن النموذج المحدد مدرج في خطتك.",
+			"notFound": "لم يتم العثور على الملف التنفيذي لـ Claude Code '{{claudePath}}'.\n\nيرجى تثبيت Claude Code CLI:\n1. قم بزيارة {{installationUrl}} لتنزيل Claude Code\n2. اتبع إرشادات التثبيت لنظام التشغيل الخاص بك\n3. تأكد من توفر الأمر 'claude' في PATH الخاص بك\n4. بدلاً من ذلك، قم بتكوين مسار مخصص في إعدادات Roo تحت 'مسار Claude Code'\n\nالخطأ الأصلي: {{originalError}}"
+		},
+		"gemini": {
+			"generate_stream": "خطأ في دفق سياق إنشاء Gemini: {{error}}",
+			"generate_complete_prompt": "خطأ في إكمال Gemini: {{error}}",
+			"sources": "المصادر:"
+		},
+		"cerebras": {
+			"authenticationFailed": "فشلت مصادقة واجهة برمجة تطبيقات Cerebras. يرجى التحقق من أن مفتاح واجهة برمجة التطبيقات الخاص بك صالح وغير منتهي الصلاحية.",
+			"accessForbidden": "الوصول إلى واجهة برمجة تطبيقات Cerebras محظور. قد لا يكون لمفتاح واجهة برمجة التطبيقات الخاص بك حق الوصول إلى النموذج أو الميزة المطلوبة.",
+			"rateLimitExceeded": "تم تجاوز حد معدل واجهة برمجة تطبيقات Cerebras. يرجى الانتظار قبل تقديم طلب آخر.",
+			"serverError": "خطأ في خادم واجهة برمجة تطبيقات Cerebras ({{status}}). يرجى المحاولة مرة أخرى لاحقًا.",
+			"genericError": "خطأ في واجهة برمجة تطبيقات Cerebras ({{status}}): {{message}}",
+			"noResponseBody": "خطأ في واجهة برمجة تطبيقات Cerebras: لا يوجد نص استجابة",
+			"completionError": "خطأ في إكمال Cerebras: {{error}}"
+		}
+	},
+	"warnings": {
+		"no_terminal_content": "لم يتم تحديد محتوى طرفية",
+		"missing_task_files": "ملفات هذه المهمة مفقودة. هل ترغب في إزالتها من قائمة المهام؟",
+		"auto_import_failed": "فشل استيراد إعدادات RooCode تلقائيًا: {{error}}"
+	},
+	"info": {
+		"no_changes": "لم يتم العثور على تغييرات.",
+		"clipboard_copy": "تم نسخ موجه النظام بنجاح إلى الحافظة",
+		"history_cleanup": "تم تنظيف {{count}} مهمة (مهام) بملفات مفقودة من السجل.",
+		"custom_storage_path_set": "تم تعيين مسار تخزين مخصص: {{path}}",
+		"default_storage_path": "تم العودة إلى استخدام مسار التخزين الافتراضي",
+		"settings_imported": "تم استيراد الإعدادات بنجاح.",
+		"auto_import_success": "تم استيراد إعدادات RooCode تلقائيًا من {{filename}}",
+		"share_link_copied": "تم نسخ رابط المشاركة إلى الحافظة",
+		"organization_share_link_copied": "تم نسخ رابط مشاركة المؤسسة إلى الحافظة!",
+		"public_share_link_copied": "تم نسخ رابط المشاركة العام إلى الحافظة!",
+		"image_copied_to_clipboard": "تم نسخ URI بيانات الصورة إلى الحافظة",
+		"image_saved": "تم حفظ الصورة في {{path}}",
+		"mode_exported": "تم تصدير الوضع '{{mode}}' بنجاح",
+		"mode_imported": "تم استيراد الوضع بنجاح"
+	},
+	"answers": {
+		"yes": "نعم",
+		"no": "لا",
+		"remove": "إزالة",
+		"keep": "احتفاظ"
+	},
+	"buttons": {
+		"save": "حفظ",
+		"edit": "تعديل",
+		"learn_more": "اعرف المزيد"
+	},
+	"tasks": {
+		"canceled": "خطأ في المهمة: تم إيقافها وإلغاؤها من قبل المستخدم.",
+		"deleted": "فشل المهمة: تم إيقافها وحذفها من قبل المستخدم.",
+		"incomplete": "المهمة #{{taskNumber}} (غير مكتملة)",
+		"no_messages": "المهمة #{{taskNumber}} (لا توجد رسائل)"
+	},
+	"storage": {
+		"prompt_custom_path": "أدخل مسار تخزين سجل المحادثات المخصص، اتركه فارغًا لاستخدام الموقع الافتراضي",
+		"path_placeholder": "D:\\RooCodeStorage",
+		"enter_absolute_path": "يرجى إدخال مسار مطلق (على سبيل المثال، D:\\RooCodeStorage أو /home/user/storage)",
+		"enter_valid_path": "يرجى إدخال مسار صالح"
+	},
+	"input": {
+		"task_prompt": "ماذا يجب أن يفعل Roo؟",
+		"task_placeholder": "اكتب مهمتك هنا"
+	},
+	"customModes": {
+		"errors": {
+			"yamlParseError": "YAML غير صالح في ملف .roomodes في السطر {{line}}. يرجى التحقق من:\n• المسافة البادئة الصحيحة (استخدم المسافات، وليس علامات التبويب)\n• علامات الاقتباس والأقواس المتطابقة\n• بنية YAML صالحة",
+			"schemaValidationError": "تنسيق أوضاع مخصصة غير صالح في .roomodes:\n{{issues}}",
+			"invalidFormat": "تنسيق أوضاع مخصصة غير صالح. يرجى التأكد من أن إعداداتك تتبع تنسيق YAML الصحيح.",
+			"updateFailed": "فشل تحديث الوضع المخصص: {{error}}",
+			"deleteFailed": "فشل حذف الوضع المخصص: {{error}}",
+			"resetFailed": "فشل إعادة تعيين الأوضاع المخصصة: {{error}}",
+			"modeNotFound": "خطأ في الكتابة: الوضع غير موجود",
+			"noWorkspaceForProject": "لم يتم العثور على مجلد مساحة عمل للوضع الخاص بالمشروع",
+			"rulesCleanupFailed": "تم حذف الوضع بنجاح، ولكن فشل حذف مجلد القواعد في {{rulesFolderPath}}. قد تحتاج إلى حذفه يدويًا."
+		},
+		"scope": {
+			"project": "مشروع",
+			"global": "عالمي"
+		}
+	},
+	"marketplace": {
+		"mode": {
+			"rulesCleanupFailed": "تمت إزالة الوضع بنجاح، ولكن فشل حذف مجلد القواعد في {{rulesFolderPath}}. قد تحتاج إلى حذفه يدويًا."
+		}
+	},
+	"mdm": {
+		"errors": {
+			"cloud_auth_required": "تتطلب مؤسستك مصادقة Roo Code Cloud. يرجى تسجيل الدخول للمتابعة.",
+			"organization_mismatch": "يجب أن تكون مصادقًا عليه باستخدام حساب Roo Code Cloud الخاص بمؤسستك.",
+			"verification_failed": "تعذر التحقق من مصادقة المؤسسة."
+		}
+	},
+	"prompts": {
+		"deleteMode": {
+			"title": "حذف الوضع المخصص",
+			"description": "هل أنت متأكد من أنك تريد حذف وضع {scope} هذا؟ سيؤدي هذا أيضًا إلى حذف مجلد القواعد المرتبط في: {{rulesFolderPath}}",
+			"descriptionNoRules": "هل أنت متأكد من أنك تريد حذف هذا الوضع المخصص؟",
+			"confirm": "حذف"
+		}
+	},
+	"commands": {
+		"preventCompletionWithOpenTodos": {
+			"description": "منع إكمال المهمة عند وجود مهام غير مكتملة في قائمة المهام"
+		}
+	}
+}

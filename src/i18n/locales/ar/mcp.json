@@ -1,0 +1,25 @@
+{
+	"errors": {
+		"invalid_settings_format": "تنسيق JSON لإعدادات MCP غير صالح. يرجى التأكد من أن إعداداتك تتبع تنسيق JSON الصحيح.",
+		"invalid_settings_syntax": "تنسيق JSON لإعدادات MCP غير صالح. يرجى التحقق من ملف الإعدادات بحثًا عن أخطاء في بناء الجملة.",
+		"invalid_settings_validation": "تنسيق إعدادات MCP غير صالح: {{errorMessages}}",
+		"create_json": "فشل إنشاء أو فتح .roo/mcp.json: {{error}}",
+		"failed_update_project": "فشل تحديث خوادم MCP للمشروع",
+		"invalidJsonArgument": "حاول Roo استخدام {{toolName}} بوسيطة JSON غير صالحة. إعادة المحاولة...",
+		"refresh_after_disable": "فشل تحديث اتصالات MCP بعد التعطيل",
+		"refresh_after_enable": "فشل تحديث اتصالات MCP بعد التمكين",
+		"disconnect_servers_partial": "فشل قطع اتصال {{count}} خادم (خوادم) MCP. تحقق من الإخراج للحصول على التفاصيل."
+	},
+	"info": {
+		"server_restarting": "إعادة تشغيل خادم {{serverName}} MCP...",
+		"server_connected": "تم توصيل خادم {{serverName}} MCP",
+		"server_deleted": "تم حذف خادم MCP: {{serverName}}",
+		"server_not_found": "لم يتم العثور على الخادم \"{{serverName}}\" في التكوين",
+		"global_servers_active": "خوادم MCP العالمية النشطة: {{mcpServers}}",
+		"project_servers_active": "خوادم MCP للمشروع النشطة: {{mcpServers}}",
+		"already_refreshing": "يجري تحديث خوادم MCP بالفعل.",
+		"refreshing_all": "جاري تحديث جميع خوادم MCP...",
+		"all_refreshed": "تم تحديث جميع خوادم MCP.",
+		"project_config_deleted": "تم حذف ملف تكوين MCP للمشروع. تم قطع اتصال جميع خوادم MCP للمشروع."
+	}
+}

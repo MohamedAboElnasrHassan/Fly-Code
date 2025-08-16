@@ -1,0 +1,87 @@
+{
+	"errorBoundary": {
+		"title": "حدث خطأ ما",
+		"reportText": "الرجاء مساعدتنا في تحسين الإبلاغ عن هذا الخطأ على",
+		"githubText": "صفحة قضايا GitHub الخاصة بنا",
+		"copyInstructions": "انسخ والصق رسالة الخطأ التالية لتضمينها كجزء من إرسالك:",
+		"errorStack": "مكدس الأخطاء:",
+		"componentStack": "مكدس المكونات:"
+	},
+	"answers": {
+		"yes": "نعم",
+		"no": "لا",
+		"cancel": "إلغاء",
+		"remove": "إزالة",
+		"keep": "احتفاظ"
+	},
+	"number_format": {
+		"thousand_suffix": "ألف",
+		"million_suffix": "مليون",
+		"billion_suffix": "مليار"
+	},
+	"ui": {
+		"search_placeholder": "بحث...",
+		"no_results": "لم يتم العثور على نتائج"
+	},
+	"mermaid": {
+		"loading": "جاري إنشاء مخطط حورية البحر...",
+		"render_error": "تعذر عرض المخطط",
+		"buttons": {
+			"zoom": "تكبير",
+			"zoomIn": "تكبير",
+			"zoomOut": "تصغير",
+			"copy": "نسخ",
+			"save": "حفظ الصورة",
+			"viewCode": "عرض الكود",
+			"viewDiagram": "عرض المخطط",
+			"close": "إغلاق"
+		},
+		"modal": {
+			"codeTitle": "كود حورية البحر"
+		},
+		"tabs": {
+			"diagram": "المخطط",
+			"code": "الكود"
+		},
+		"feedback": {
+			"imageCopied": "تم نسخ الصورة إلى الحافظة",
+			"copyError": "خطأ في نسخ الصورة"
+		}
+	},
+	"file": {
+		"errors": {
+			"invalidDataUri": "تنسيق URI للبيانات غير صالح",
+			"copyingImage": "خطأ في نسخ الصورة: {{error}}",
+			"openingImage": "خطأ في فتح الصورة: {{error}}",
+			"pathNotExists": "المسار غير موجود: {{path}}",
+			"couldNotOpen": "تعذر فتح الملف: {{error}}",
+			"couldNotOpenGeneric": "تعذر فتح الملف!"
+		},
+		"success": {
+			"imageDataUriCopied": "تم نسخ URI بيانات الصورة إلى الحافظة"
+		}
+	},
+	"confirmation": {
+		"deleteMessage": "حذف الرسالة",
+		"deleteWarning": "سيؤدي حذف هذه الرسالة إلى حذف جميع الرسائل اللاحقة في المحادثة. هل تريد المتابعة؟",
+		"editMessage": "تعديل الرسالة",
+		"editWarning": "سيؤدي تعديل هذه الرسالة إلى حذف جميع الرسائل اللاحقة في المحادثة. هل تريد المتابعة؟",
+		"proceed": "متابعة"
+	},
+	"time_ago": {
+		"just_now": "الآن",
+		"seconds_ago": "منذ {{count}} ثواني",
+		"minute_ago": "منذ دقيقة",
+		"minutes_ago": "منذ {{count}} دقائق",
+		"hour_ago": "منذ ساعة",
+		"hours_ago": "منذ {{count}} ساعات",
+		"day_ago": "منذ يوم",
+		"days_ago": "منذ {{count}} أيام",
+		"week_ago": "منذ أسبوع",
+		"weeks_ago": "منذ {{count}} أسابيع",
+		"month_ago": "منذ شهر",
+		"months_ago": "منذ {{count}} أشهر",
+		"year_ago": "منذ سنة",
+		"years_ago": "منذ {{count}} سنوات"
+	}
+}

@@ -1,0 +1,65 @@
+{
+	"unknownError": "خطأ غير معروف",
+	"authenticationFailed": "فشل إنشاء التضمينات: فشلت المصادقة. يرجى التحقق من مفتاح واجهة برمجة التطبيقات الخاص بك.",
+	"failedWithStatus": "فشل إنشاء التضمينات بعد {{attempts}} محاولات: HTTP {{statusCode}} - {{errorMessage}}",
+	"failedWithError": "فشل إنشاء التضمينات بعد {{attempts}} محاولات: {{errorMessage}}",
+	"failedMaxAttempts": "فشل إنشاء التضمينات بعد {{attempts}} محاولات",
+	"textExceedsTokenLimit": "النص في الفهرس {{index}} يتجاوز الحد الأقصى للرموز ({{itemTokens}} > {{maxTokens}}). جاري التخطي.",
+	"rateLimitRetry": "تم الوصول إلى حد المعدل، إعادة المحاولة في {{delayMs}} مللي ثانية (محاولة {{attempt}}/{{maxRetries}})",
+	"ollama": {
+		"couldNotReadErrorBody": "تعذر قراءة نص الخطأ",
+		"requestFailed": "فشل طلب واجهة برمجة تطبيقات Ollama بالحالة {{status}} {{statusText}}: {{errorBody}}",
+		"invalidResponseStructure": "بنية استجابة غير صالحة من واجهة برمجة تطبيقات Ollama: لم يتم العثور على مصفوفة \"embeddings\" أو أنها ليست مصفوفة.",
+		"embeddingFailed": "فشل تضمين Ollama: {{message}}",
+		"serviceNotRunning": "خدمة Ollama لا تعمل في {{baseUrl}}",
+		"serviceUnavailable": "خدمة Ollama غير متاحة (الحالة: {{status}})",
+		"modelNotFound": "لم يتم العثور على نموذج Ollama: {{modelId}}",
+		"modelNotEmbeddingCapable": "نموذج Ollama غير قادر على التضمين: {{modelId}}",
+		"hostNotFound": "لم يتم العثور على مضيف Ollama: {{baseUrl}}"
+	},
+	"scanner": {
+		"unknownErrorProcessingFile": "خطأ غير معروف في معالجة الملف {{filePath}}",
+		"unknownErrorDeletingPoints": "خطأ غير معروف في حذف النقاط لـ {{filePath}}",
+		"failedToProcessBatchWithError": "فشل معالجة الدفعة بعد {{maxRetries}} محاولات: {{errorMessage}}"
+	},
+	"vectorStore": {
+		"qdrantConnectionFailed": "فشل الاتصال بقاعدة بيانات Qdrant vector. يرجى التأكد من أن Qdrant قيد التشغيل ويمكن الوصول إليه في {{qdrantUrl}}. خطأ: {{errorMessage}}",
+		"vectorDimensionMismatch": "فشل تحديث فهرس المتجهات للنموذج الجديد. يرجى محاولة مسح الفهرس والبدء من جديد. التفاصيل: {{errorMessage}}"
+	},
+	"validation": {
+		"authenticationFailed": "فشلت المصادقة. يرجى التحقق من مفتاح واجهة برمجة التطبيقات الخاص بك في الإعدادات.",
+		"connectionFailed": "فشل الاتصال بخدمة التضمين. يرجى التحقق من إعدادات الاتصال والتأكد من تشغيل الخدمة.",
+		"modelNotAvailable": "النموذج المحدد غير متاح. يرجى التحقق من تكوين النموذج الخاص بك.",
+		"configurationError": "تكوين التضمين غير صالح. يرجى مراجعة إعداداتك.",
+		"serviceUnavailable": "خدمة التضمين غير متاحة. يرجى التأكد من أنها قيد التشغيل ويمكن الوصول إليها.",
+		"invalidEndpoint": "نقطة نهاية واجهة برمجة التطبيقات غير صالحة. يرجى التحقق من تكوين عنوان URL الخاص بك.",
+		"invalidEmbedderConfig": "تكوين التضمين غير صالح. يرجى التحقق من إعداداتك.",
+		"invalidApiKey": "مفتاح واجهة برمجة التطبيقات غير صالح. يرجى التحقق من تكوين مفتاح واجهة برمجة التطبيقات الخاص بك.",
+		"invalidBaseUrl": "عنوان URL الأساسي غير صالح. يرجى التحقق من تكوين عنوان URL الخاص بك.",
+		"invalidModel": "نموذج غير صالح. يرجى التحقق من تكوين النموذج الخاص بك.",
+		"invalidResponse": "استجابة غير صالحة من خدمة التضمين. يرجى التحقق من التكوين الخاص بك.",
+		"apiKeyRequired": "مفتاح واجهة برمجة التطبيقات مطلوب لهذا المضمن",
+		"baseUrlRequired": "عنوان URL الأساسي مطلوب لهذا المضمن"
+	},
+	"serviceFactory": {
+		"openAiConfigMissing": "تكوين OpenAI مفقود لإنشاء المضمن",
+		"ollamaConfigMissing": "تكوين Ollama مفقود لإنشاء المضمن",
+		"openAiCompatibleConfigMissing": "تكوين متوافق مع OpenAI مفقود لإنشاء المضمن",
+		"geminiConfigMissing": "تكوين Gemini مفقود لإنشاء المضمن",
+		"mistralConfigMissing": "تكوين Mistral مفقود لإنشاء المضمن",
+		"invalidEmbedderType": "نوع المضمن الذي تم تكوينه غير صالح: {{embedderProvider}}",
+		"vectorDimensionNotDeterminedOpenAiCompatible": "تعذر تحديد بُعد المتجه للنموذج '{{modelId}}' مع الموفر '{{provider}}'. يرجى التأكد من تعيين 'بُعد التضمين' بشكل صحيح في إعدادات موفر متوافق مع OpenAI.",
+		"vectorDimensionNotDetermined": "تعذر تحديد بُعد المتجه للنموذج '{{modelId}}' مع الموفر '{{provider}}'. تحقق من ملفات تعريف النموذج أو التكوين.",
+		"qdrantUrlMissing": "عنوان URL الخاص بـ Qdrant مفقود لإنشاء مخزن المتجهات",
+		"codeIndexingNotConfigured": "لا يمكن إنشاء الخدمات: لم يتم تكوين فهرسة الكود بشكل صحيح"
+	},
+	"orchestrator": {
+		"indexingFailedNoBlocks": "فشلت الفهرسة: لم تتم فهرسة أي كتل كود بنجاح. يشير هذا عادةً إلى وجود مشكلة في تكوين المضمن.",
+		"indexingFailedCritical": "فشلت الفهرسة: لم تتم فهرسة أي كتل كود بنجاح على الرغم من العثور على ملفات للمعالجة. يشير هذا إلى فشل حرج في المضمن.",
+		"fileWatcherStarted": "بدأ مراقب الملفات.",
+		"fileWatcherStopped": "توقف مراقب الملفات.",
+		"failedDuringInitialScan": "فشل أثناء الفحص الأولي: {{errorMessage}}",
+		"unknownError": "خطأ غير معروف",
+		"indexingRequiresWorkspace": "تتطلب الفهرسة مجلد مساحة عمل مفتوح"
+	}
+}

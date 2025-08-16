@@ -1,0 +1,16 @@
+{
+	"title": "الحساب",
+	"profilePicture": "صورة الملف الشخصي",
+	"logOut": "تسجيل الخروج",
+	"testApiAuthentication": "اختبار مصادقة واجهة برمجة التطبيقات",
+	"signIn": "الاتصال بـ Roo Code Cloud",
+	"connect": "اتصل الآن",
+	"cloudBenefitsTitle": "الاتصال بـ Roo Code Cloud",
+	"cloudBenefitWalkaway": "متابعة المهام والتحكم فيها من أي مكان باستخدام Roomote Control",
+	"cloudBenefitSharing": "مشاركة المهام مع الآخرين",
+	"cloudBenefitHistory": "الوصول إلى سجل المهام الخاص بك",
+	"cloudBenefitMetrics": "الحصول على عرض شامل لاستهلاكك للرموز",
+	"visitCloudWebsite": "زيارة Roo Code Cloud",
+	"remoteControl": "Roomote Control",
+	"remoteControlDescription": "تمكين متابعة المهام والتفاعل معها في مساحة العمل هذه باستخدام Roo Code Cloud"
+}
